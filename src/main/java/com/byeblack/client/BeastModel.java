@@ -63,8 +63,8 @@ public class BeastModel extends EntityModel<LivingEntityRenderState> {
     @Override
     public void setAngles(LivingEntityRenderState state) {
         super.setAngles(state);
-        float swing = state.limbFrequency * 0.6662f;
-        float amp = state.limbAmplitudeMultiplier * s.swing();
+        float swing = state.limbSwingAnimationProgress * 0.6662f;
+        float amp = state.limbSwingAmplitude * s.swing();
         float t = state.age;
 
         head.yaw = state.relativeHeadYaw * MathHelper.RADIANS_PER_DEGREE;
