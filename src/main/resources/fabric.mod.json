@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "byeblack",
+  "version": "${version}",
+  "name": "byeblack",
+  "description": "Iki yeni boyut: siyah Void (uzun yaratik, voice chat ile sesini duyar) ve kapili Koridor (her kapi farkli labirent + yaratik).",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.byeblack.ByeBlack"],
+    "client": ["com.byeblack.client.ByeBlackClient"],
+    "voicechat": ["com.byeblack.VoiceChatPlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "voicechat": "*"
+  }
+}

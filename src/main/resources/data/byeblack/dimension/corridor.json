@@ -1,0 +1,13 @@
+{
+  "type": "byeblack:corridor",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "byeblack:corridor",
+      "features": false,
+      "lakes": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}
